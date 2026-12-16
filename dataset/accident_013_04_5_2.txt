@@ -1,0 +1,7 @@
+label : accident
+form : 01304
+scripter : 013
+page : 04
+row : 5
+column :  2
+size : small

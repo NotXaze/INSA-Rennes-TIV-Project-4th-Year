@@ -1,0 +1,7 @@
+/home/alice-farret/Documents/Info/4A/S7/IA/Traitement /traitementimage/generated/CMakeFiles/croix.dir
+/home/alice-farret/Documents/Info/4A/S7/IA/Traitement /traitementimage/generated/CMakeFiles/case_vide.dir
+/home/alice-farret/Documents/Info/4A/S7/IA/Traitement /traitementimage/generated/CMakeFiles/filtre22.dir
+/home/alice-farret/Documents/Info/4A/S7/IA/Traitement /traitementimage/generated/CMakeFiles/segmentation.dir
+/home/alice-farret/Documents/Info/4A/S7/IA/Traitement /traitementimage/generated/CMakeFiles/Projet_OpenCV_CMake.dir
+/home/alice-farret/Documents/Info/4A/S7/IA/Traitement /traitementimage/generated/CMakeFiles/edit_cache.dir
+/home/alice-farret/Documents/Info/4A/S7/IA/Traitement /traitementimage/generated/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,7 @@
+label : bomb
+form : 00204
+scripter : 002
+page : 04
+row : 2
+column :  5
+size : large

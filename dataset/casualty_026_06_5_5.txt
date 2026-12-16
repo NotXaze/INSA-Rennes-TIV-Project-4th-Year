@@ -1,0 +1,7 @@
+label : casualty
+form : 02606
+scripter : 026
+page : 06
+row : 5
+column :  5
+size : medium

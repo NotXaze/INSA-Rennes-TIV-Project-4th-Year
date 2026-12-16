@@ -1,0 +1,7 @@
+label : person
+form : 00919
+scripter : 009
+page : 19
+row : 6
+column :  5
+size : medium

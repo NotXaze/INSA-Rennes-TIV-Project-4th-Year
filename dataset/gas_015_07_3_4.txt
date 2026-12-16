@@ -1,0 +1,7 @@
+label : gas
+form : 01507
+scripter : 015
+page : 07
+row : 3
+column :  4
+size : medium

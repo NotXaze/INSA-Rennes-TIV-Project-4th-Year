@@ -1,0 +1,7 @@
+label : electricity
+form : 02402
+scripter : 024
+page : 02
+row : 4
+column :  5
+size : medium

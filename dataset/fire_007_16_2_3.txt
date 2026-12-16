@@ -1,0 +1,7 @@
+label : fire
+form : 00716
+scripter : 007
+page : 16
+row : 2
+column :  3
+size : small

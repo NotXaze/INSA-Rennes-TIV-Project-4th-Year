@@ -1,0 +1,7 @@
+label : fire
+form : 01303
+scripter : 013
+page : 03
+row : 2
+column :  5
+size : small

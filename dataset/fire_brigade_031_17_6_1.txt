@@ -1,0 +1,7 @@
+label : fire_brigade
+form : 03117
+scripter : 031
+page : 17
+row : 6
+column :  1
+size : large

@@ -1,0 +1,40 @@
+flowchart TD
+    %% ==========================================
+    %% NŒUDS
+    %% ==========================================
+    A["`Fichiers à traiter`"]
+    B("`Detection des mires<br/>*Quentin - croix.cpp*`")
+    C("`Alignement des mires sur les positions de 00000.png<br/>*Quentin - croix.cpp, exemple : rotated_sample/*`")
+    C1("`Image non conforme, non traitée`")
+    D("`Detection des carrés de grandes surfaces, plus de 10^5 pixels carré<br/>*Quentin - filtre22.cpp*`")
+    E["`Images alignées`"]
+    E1("`Ne contient pas d'icones, non traitée`")
+    F("`Lecture du code binaire<br/>*Yannaëlle - take_num_page.cpp*`")
+    F1("`Découpage des lignes d'icones<br/>*Quentin - segmentation.cpp*`")
+    G["`Dans le dossier XXXXX : ligneX.png<br/>*Quentin - segmentation.cpp, exemple : segmented_sample/*`"]
+    H["`Fichiers de ligne`"]
+    I("`Detection de l'icone dessinée sur cette ligne<br/>*TBD*`")
+    I1("`Detection du texte de taille<br/>*TBD*`")
+    I2("`Extraction des cases manuscrites<br/>*TBD*`")
+    J["`Labelisation des fichiers-icones : page_scripter_colonne_ligne_label_taille.png<br/>*TBD*`"]
+
+    %% ==========================================
+    %% LIAISONS (FLUX)
+    %% ==========================================
+    A --> B
+    B --> |Oui| C
+    B --> |Non| C1
+    C --> |Fichier : Image alignée| D
+    D --> |Oui| E
+    D --> |Non| E1
+    E --> F
+    E --> F1
+    F --> |Entier : Contenant le numero de la page et de l'écrivain - XXXXX| G
+    F1 --> |Dossier : Contenant une image par ligne d'icones de l'image traitée - ligneX.png| G  
+    G --> H
+    H --> I
+    H --> I1
+    H --> I2
+    I --> |String : Label de l'icone ou Unknown| J
+    I1 --> |String : Label de taille : small, medium, large ou none| J
+    I2 --> |Image : 1 image par case sur la ligne| J

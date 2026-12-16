@@ -1,0 +1,7 @@
+label : bomb
+form : 00816
+scripter : 008
+page : 16
+row : 4
+column :  3
+size : medium

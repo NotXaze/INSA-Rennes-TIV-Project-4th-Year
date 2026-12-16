@@ -1,0 +1,7 @@
+label : car
+form : 00817
+scripter : 008
+page : 17
+row : 0
+column :  5
+size : medium

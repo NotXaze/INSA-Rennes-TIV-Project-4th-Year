@@ -1,0 +1,7 @@
+label : police
+form : 01406
+scripter : 014
+page : 06
+row : 4
+column :  4
+size : medium

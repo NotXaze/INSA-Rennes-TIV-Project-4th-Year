@@ -1,0 +1,7 @@
+label : person
+form : 02708
+scripter : 027
+page : 08
+row : 2
+column :  2
+size : small

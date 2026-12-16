@@ -1,0 +1,7 @@
+label : person
+form : 01712
+scripter : 017
+page : 12
+row : 6
+column :  4
+size : medium

@@ -1,0 +1,7 @@
+label : casualty
+form : 00714
+scripter : 007
+page : 14
+row : 4
+column :  2
+size : medium
