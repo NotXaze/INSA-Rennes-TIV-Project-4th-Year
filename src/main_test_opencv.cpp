@@ -105,6 +105,17 @@ int main (int argc, char* argv[]) {
                     string taille = identifier_taille(zoneTaille, 0.35); // Détermination de la taille de la ligne
 
                     for (int j = 1; j < cells.size(); j++) { // on exclus le picto de label
+                        // Conversion en niveaux de gris
+                        cv::Mat cell_gray;
+                        if (cells[j].channels() == 3) {
+                            cv::cvtColor(cells[j], cell_gray, cv::COLOR_BGR2GRAY);
+                        } else {
+                            cell_gray = cells[j];
+                        }
+                        // Si la case est vide, on l'ignore et on passe à la suivante
+                        if (case_vide(cell_gray)) {
+                            continue;
+                        }
                         imwrite(fichier_output + "/" + label + "_" + scripterStr + "_" + pageStr+ "_" + to_string(i) + "_" + to_string(j) + ".png", cells[j]);
                         ofstream fichier_txt(fichier_output + "/" + label + "_" + scripterStr + "_" + pageStr+ "_" + to_string(i) + "_" + to_string(j)  + ".txt");
                         if (fichier_txt.is_open()) {

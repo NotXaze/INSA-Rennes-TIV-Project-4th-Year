@@ -13,16 +13,13 @@ target_link_libraries(croix ${OpenCV_LIBS})
 
 add_executable(case_vide
                 src/case_vide.cpp
-                src/case_vide_test.cpp
         src/recadrer_image.cpp
         src/identifier_picto.cpp
-        src/test_identification.cpp
 )
 target_include_directories(case_vide PRIVATE include)
 target_link_libraries(case_vide ${OpenCV_LIBS})
 
 add_executable(identification
-        src/test_identification.cpp
         src/identifier_picto.cpp
         src/recadrer_image.cpp
 )

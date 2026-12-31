@@ -8,14 +8,11 @@
 // Prend en parametre l'image d'un seul petit carré
 bool case_vide(const cv::Mat& image) {
     if (image.empty()) return true;
-
-
-    // On stockera dans binary l'image transformée en blanc et noir
     cv::Mat binary;
-    cv::threshold(image, binary, 0, 255, cv::THRESH_BINARY_INV | cv::THRESH_OTSU);
-    int inkPixelCount = cv::countNonZero(binary);
-    int totalPixels = image.rows * image.cols;
-    float inkRatio = static_cast<float>(inkPixelCount) / totalPixels;
+    cv::threshold(image, binary, 0, 255, cv::THRESH_BINARY_INV | cv::THRESH_OTSU); //On transforme l'image en noir et blanc (pixel 0 ou 255)
+    int inkPixelCount = cv::countNonZero(binary); //Compte le nb de pixels qui sont blancs (correspondant à l'encre)
+    int totalPixels = image.rows * image.cols; //nb total de pixels
+    float inkRatio = static_cast<float>(inkPixelCount) / totalPixels; // Proportion d'encre
     // seuil de 0.5%
     const float seuil = 0.005f;
     return (inkRatio < seuil);
